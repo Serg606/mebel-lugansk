@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мебельный дом «Луганск-Мебель» — кухни, шкафы, мебель на заказ</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+  body { background:#faf7f2; color:#2b2118; }
+  .container { max-width:1100px; margin:0 auto; padding:0 20px; }
+  header { background:#fff; padding:18px 0; box-shadow:0 2px 10px rgba(0,0,0,.06); position:sticky; top:0; }
+  .nav { display:flex; justify-content:space-between; align-items:center; }
+  .logo { font-size:22px; font-weight:800; color:#5c3a1e; }
+  .logo span { color:#c8873c; }
+  .nav a { color:#2b2118; text-decoration:none; margin-left:22px; font-size:15px; }
+  .nav a.cta { background:#c8873c; color:#fff; padding:10px 20px; border-radius:8px; font-weight:600; }
+  .hero { background:linear-gradient(135deg,#4a2f1a 0%,#7a4e28 60%,#a9743f 100%); color:#fff; padding:90px 0; }
+  .hero h1 { font-size:44px; max-width:640px; line-height:1.15; }
+  .hero p { margin-top:18px; font-size:19px; max-width:520px; opacity:.92; }
+  .hero .btn { display:inline-block; margin-top:30px; background:#f2b64b; color:#3a2413; font-weight:700; padding:16px 36px; border-radius:10px; text-decoration:none; font-size:17px; }
+  .hero .note { margin-top:14px; font-size:14px; opacity:.75; }
+  .section { padding:70px 0; }
+  .section h2 { font-size:32px; margin-bottom:12px; text-align:center; }
+  .section .sub { text-align:center; color:#7a6a58; margin-bottom:44px; font-size:17px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:24px; }
+  .card { background:#fff; border-radius:14px; overflow:hidden; box-shadow:0 4px 16px rgba(60,40,20,.08); }
+  .card .img { height:180px; display:flex; align-items:flex-end; padding:16px; color:#fff; font-weight:700; font-size:18px; text-shadow:0 1px 4px rgba(0,0,0,.4); }
+  .img1 { background:linear-gradient(120deg,#8a5a2b,#c8873c); }
+  .img2 { background:linear-gradient(120deg,#5c3a1e,#8a5a2b); }
+  .img3 { background:linear-gradient(120deg,#a9743f,#d9a860); }
+  .img4 { background:linear-gradient(120deg,#6b4423,#9c6b35); }
+  .card .body { padding:18px; }
+  .card .body p { color:#7a6a58; font-size:14px; margin-top:6px; }
+  .price { color:#c8873c; font-weight:700; margin-top:10px; }
+  .adv { background:#fff; }
+  .adv-item { text-align:center; padding:10px; }
+  .adv-item .icon { font-size:40px; }
+  .adv-item h3 { margin:10px 0 6px; font-size:18px; }
+  .adv-item p { color:#7a6a58; font-size:14px; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:20px; }
+  .step { background:#fff; border-radius:12px; padding:22px; box-shadow:0 3px 12px rgba(60,40,20,.07); }
+  .step .num { width:36px; height:36px; border-radius:50%; background:#c8873c; color:#fff; display:flex; align-items:center; justify-content:center; font-weight:800; }
+  .step h3 { margin:12px 0 6px; font-size:17px; }
+  .step p { color:#7a6a58; font-size:14px; }
+  .form-sec { background:#2b2118; color:#fff; padding:70px 0; }
+  .form-sec h2 { font-size:30px; }
+  .form-sec p { margin-top:10px; opacity:.85; }
+  .form-box { margin-top:30px; display:flex; gap:12px; flex-wrap:wrap; }
+  .form-box input { flex:1; min-width:220px; padding:14px 16px; border-radius:8px; border:none; font-size:15px; }
+  .form-box button { background:#f2b64b; border:none; padding:14px 34px; border-radius:8px; font-weight:700; font-size:15px; cursor:pointer; }
+  footer { padding:26px 0; text-align:center; color:#9a8a76; font-size:14px; }
+  @media(max-width:600px){ .hero h1{font-size:30px;} .nav a{display:none;} .nav a.cta{display:inline-block;} }
+.section .container .grid .card div .body {
+	font-family: Cambria, Hoefler Text, Liberation Serif, Times, Times New Roman, serif;
+}
+</style>
+</head>
+<body>
+<header><div class="container nav">
+  <div class="logo">	
+    <p>Ознакомительный вариант сайта</p>
+    <p>Луганск<span>-Мебель</span></p>
+  </div>
+  <nav><a href="#">Каталог</a><a href="#">Доставка</a><a href="#">Контакты</a><a class="cta" href="#order">Заказать замер</a></nav>
+</div></header>
+
+<section class="hero"><div class="container">
+  <h1>Мебель для дома и офиса с доставкой по Луганску</h1>
+  <p>Кухни, шкафы-купе, спальни и офисная мебель. Более 500 моделей в наличии, изготовление по вашим размерам за 10 дней.</p>
+  <a class="btn" href="#order">Бесплатный замер →</a>
+  <div class="note">Замер и дизайн-проект — бесплатно, без обязательств</div>
+</div></section>
+
+<section class="section"><div class="container">
+  <h2>Популярные направления</h2>
+  <p class="sub">Мебель в наличии на складе и на заказ по индивидуальным размерам</p>
+  <div class="grid">
+    <div class="card"><img src="kuhni.jpg" width="245" height="180" alt=""/>
+      <div>
+        <div class="body">
+          <h3><strong>Кухни на заказ</strong></h3>
+        </div>
+      </div><div class="body"><p>Гарнитуры по вашим размерам. Фасады МДФ, пластик, эмаль.</p><div class="price">от 28 000 ₽ за пог.м</div></div></div>
+    <div class="card"><img src="schkaf.png" width="235" height="178" alt=""/>
+      <div>
+        <div class="body">
+          <h3>Шкафы-купе</h3>
+        </div>
+      </div><div class="body"><p>Встроенные и корпусные. Зеркала, подсветка, наполнение под вас.</p><div class="price">от 18 000 ₽</div></div></div>
+    <div class="card"><img src="Spalni.jpg" width="250" height="175" alt=""/>
+      <div>
+        <div class="body">
+          <h3>Спальни и гостиные</h3>
+        </div>
+      </div><div class="body"><p>Готовые комплекты и модульные системы на выбор.</p><div class="price">от 32 000 ₽</div></div></div>
+    <div class="card"><img src="Ofismebel.jpg" width="245" height="175" alt=""/>
+      <div>
+        <div class="body">
+          <h3>Офисная мебель</h3>
+        </div>
+      </div><div class="body"><p>Рабочие места, стойки, кресла для офисов и салонов.</p><div class="price">от 12 000 ₽</div></div></div>
+  </div>
+</div></section>
+
+<section class="section adv"><div class="container">
+  <h2>Почему выбирают нас</h2>
+  <p class="sub">Работаем в Луганске с 2019 года</p>
+  <div class="grid">
+    <div class="adv-item"><div class="icon">📐</div><h3>Бесплатный замер</h3><p>Замерщик приедет в удобное время, дизайн-проект — в подарок</p></div>
+    <div class="adv-item"><div class="icon">🚚</div><h3>Доставка и сборка</h3><p>Привезём, поднимем на этаж и соберём в день доставки</p></div>
+    <div class="adv-item"><div class="icon">✅</div><h3>Гарантия 2 года</h3><p>Официальная гарантия на фурнитуру и материалы</p></div>
+    <div class="adv-item"><div class="icon">💳</div><h3>Рассрочка 0%</h3><p>Оплата частями без переплат и скрытых комиссий</p></div>
+  </div>
+</div></section>
+
+<section class="section"><div class="container">
+  <h2>Как мы работаем</h2>
+  <p class="sub">От заявки до готовой мебели — 10–14 дней</p>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3>Заявка</h3><p>Оставляете заявку или звоните — обсуждаем задачу</p></div>
+    <div class="step"><div class="num">2</div><h3>Замер</h3><p>Приезжаем, делаем замеры и дизайн-проект</p></div>
+    <div class="step"><div class="num">3</div><h3>Договор</h3><p>Фиксируем цену, сроки и материалы в договоре</p></div>
+    <div class="step"><div class="num">4</div><h3>Установка</h3><p>Доставляем и собираем, вы принимаете работу</p></div>
+  </div>
+</div></section>
+
+<section class="form-sec" id="order"><div class="container">
+  <h2>Запишитесь на бесплатный замер</h2>
+  <p>Оставьте телефон — перезвоним в течение 15 минут и договоримся о времени визита</p>
+  <div class="form-box">
+    <input type="tel" placeholder="Ваш телефон">
+    <button>Записаться на замер</button>
+  </div>
+</div></section>
+
+<footer><div class="container">г. Луганск, ул. Оборонная, 40Б · +7 (111) 222-33-44 · Ежедневно 9:00–19:00</div></footer>
+</body>
+</html>
